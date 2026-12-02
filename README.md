@@ -18,7 +18,7 @@ Aplicação web desenvolvida como **Projeto Integrador** voltada ao apoio emocio
 - `/autocuidado` — Guia prático para montar e acompanhar hábitos de autocuidado.
 - `/diario` — Diário emocional protegido por conta para registrar humor e anotações do dia.
 - `/perfil` — Resumo pessoal de registros, favoritos e progresso.
-- `/apoio` — Informações sobre canais de ajuda gratuita (CVV — 188) e formulário de contato.
+- `/apoio` — Rede de apoio com canais gratuitos (SAMU 192, CVV 188, CAPS/UBS e Disque Saúde 136) e orientações práticas para pedir ajuda.
 - `/login` — Autenticação (entrar, criar conta e recuperação de senha).
 
 ## Como executar localmente

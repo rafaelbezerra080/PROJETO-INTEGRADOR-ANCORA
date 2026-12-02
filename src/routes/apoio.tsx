@@ -3,11 +3,11 @@ import Contato from "@/features/ancora/screens/Contato";
 export const Route = createFileRoute("/apoio")({
   head: () => ({
     meta: [
-      { title: "Apoio e contato | Âncora" },
+      { title: "Rede de apoio | Âncora" },
       {
         name: "description",
         content:
-          "Âncora: um respiro por vez. Exercícios, diário emocional e práticas de autocuidado.",
+          "Encontre canais gratuitos de apoio emocional e atendimento em saúde mental no Brasil.",
       },
     ],
   }),
