@@ -188,8 +188,7 @@ function PerfilConteudo() {
       </div>
 
       <p className="mt-8 text-center text-xs leading-5 text-ancora-muted">
-        Os dados ficam armazenados somente neste navegador. A Âncora não substitui acompanhamento
-        profissional.
+        A Âncora não substitui acompanhamento profissional.
       </p>
     </div>
   );

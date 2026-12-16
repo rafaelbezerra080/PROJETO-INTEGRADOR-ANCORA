@@ -162,7 +162,7 @@ export default function Home() {
                 Como você está, de verdade?
               </h2>
               <p className="mt-2 text-sm leading-6 text-ancora-muted">
-                Escolha sem pensar demais. O registro fica somente neste navegador.
+                Escolha sem pensar demais.
               </p>
             </div>
 
